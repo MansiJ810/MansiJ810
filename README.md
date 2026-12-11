@@ -47,6 +47,7 @@
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
 ### 🤖 Machine Learning & AI
@@ -93,6 +94,20 @@
 
 ---
 
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="www.linkedin.com/in/mansi-jha-bd812">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mansijha081005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+  </a>
+</p>
+
+
+---
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:8957E5&height=100&section=footer"/>
@@ -104,13 +119,4 @@
 
 <p align="center">
   Thanks for visiting my GitHub profile!
-</p>
-
-
----
-
-<p align="center">
-  ⭐ Thanks for visiting my GitHub profile!
-  <br/>
-  Let's learn, build and grow together.
 </p>

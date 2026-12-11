@@ -66,14 +66,20 @@
 
 ## 📂 Featured Projects
 
-| Project | Description | Tools |
-|---|---|---|
-| Data Analysis Project | Exploratory data analysis and insights | Python, Pandas |
-| SQL Analysis Project | Business queries and data exploration | SQL |
-| Power BI Dashboard | Interactive business dashboard | Power BI |
-| Machine Learning Project | Predictive modelling | Python, Scikit-learn |
-
-> Replace these examples with your actual project links as you publish them.
+| Category | Project | Description | Tools |
+|---|---|---|---|
+| Data Analyst | E-Commerce Funnel & Cohort Retention Analysis | Customer journey, checkout drop-off and retention analysis. | PostgreSQL, Python, Pandas |
+| Data Analyst | A/B Testing & Statistical Significance Engine | Marketing campaign evaluation using hypothesis testing. | Python, SciPy, Statsmodels, SQL |
+| Business Analyst | Unit Economics & Pricing Tier Optimization | CAC, LTV, profitability and pricing optimization. | Excel, SQL |
+| Business Analyst | Retail Inventory ABC-XYZ Classification | Inventory classification and working capital optimization. | Excel, SQL, KNIME |
+| BI Developer | Enterprise Sales & Margin Data Warehouse | Star Schema, ETL, DAX and interactive dashboards. | SQL, dbt, Power BI |
+| BI Developer | Executive P&L & Financial Variance Dashboard | Financial KPIs, budget comparisons and RLS. | Power BI, SQL, DAX |
+| Data Scientist | Dynamic Pricing & Demand Elasticity Engine | Demand prediction and price elasticity modelling. | Python, Scikit-learn, LightGBM, SHAP |
+| Data Scientist | Credit Default Risk Scoring with Explainable AI | Loan default prediction and explainable ML. | Python, XGBoost, SHAP, LIME |
+| ML Engineer | End-to-End MLOps Pipeline | ML automation, experiment tracking and deployment. | Python, MLflow, DVC, Docker |
+| ML Engineer | Real-Time Fraud Detection Microservice | Real-time fraud prediction using a deployed ML API. | Python, FastAPI, Redis, Docker |
+| AI Engineer | Hybrid RAG System with Automated Evaluation | Document Q&A using hybrid search and RAG evaluation. | Python, Qdrant, RAGAS, LangChain |
+| AI Engineer | Text-to-SQL Autonomous Data Analyst Agent | Natural-language-to-SQL agent with query validation. | Python, LangGraph, DuckDB, Pydantic |
 
 ---
 
@@ -87,15 +93,6 @@
 - [ ] Deep Learning
 - [ ] Generative AI and LLM Applications
 - [ ] AI Engineering and Deployment
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" height="165"/>
-</p>
 
 ---
 

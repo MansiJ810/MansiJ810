@@ -32,34 +32,30 @@
 
 ---
 
-## 🛠️ Tech Stack & Tools
 
-### Programming & Query Languages
+## 🛠️ Technologies & Tools
 
+### 💻 Programming & Query Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,r" />
+<img src="https://skillicons.dev/icons?i=python,mysql,r"/>
 </p>
 
-### Data Analysis & Visualization
-
+### 📊 Data Analytics & Visualization
 <p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 </p>
 
-### Machine Learning & AI
-
+### 🤖 Machine Learning & AI
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch"/>
 </p>
 
-### Development & Databases
-
+### ⚙️ Development & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker"/>
 </p>
 
 ---
@@ -96,16 +92,19 @@
 
 ---
 
-## 🤝 Connect With Me
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="YOUR_EMAIL_LINK">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:8957E5&height=100&section=footer"/>
 </p>
+
+<h3 align="center">
+  ✨ Turning Curiosity into Code, and Data into Decisions.
+</h3>
+
+<p align="center">
+  Thanks for visiting my GitHub profile!
+</p>
+
 
 ---
 
